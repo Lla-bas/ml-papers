@@ -9,13 +9,13 @@ date_read: 2026-11-27
 
 # Attention Is All You Need
 
-The Transformer was the first sequence transduction model based entirely on attention, enabling parallelized training across the sequence and kick-starting the modern LLM era.
+The Transformer was the first sequence transduction model based entirely on self-attention, enabling parallelized training across sequence positions.
 
 ## Takeaways
 
-It replaces recurrent and convolutional layers with multi-head self-attention built on Scaled Dot-Product Attention. Scaling by `1/sqrt(d_k)` keeps softmax gradients from vanishing at large dimensions, while multiple heads let the model attend to different representation subspaces at once.
+It uses multi-head self-attention built on Scaled Dot-Product Attention. Scaling dot products by `1/sqrt(d_k)` prevents large magnitudes from pushing softmax into regions with vanishing gradients, while multiple heads let the model attend to different representation subspaces at once.
 
-Positional encodings (the same shape as the token embeddings, added element-wise) inject sequence order since attention itself has no notion of position.
+Positional encodings (matching $d_{\text{model}}$ and added element-wise to token embeddings) inject sequence order, since self-attention has no notion of position (permutation-invariant).
 
 ## Citation
 ```bibtex
