@@ -81,8 +81,8 @@ def render_index(papers: list[dict[str, object]]) -> str:
         )
 
     lines: list[str] = [
-        "| Paper | Authors | Venue | Read |",
-        "| :--- | :--- | :--- | :---: |",
+        "| Paper | Authors | Venue | Read | PDF |",
+        "| :--- | :--- | :--- | :---: | :---: |",
     ]
 
     for p in papers:
@@ -90,15 +90,14 @@ def render_index(papers: list[dict[str, object]]) -> str:
         note_path = str(p["_path"])
         url = str(p.get("url", "")).strip()
         title_cell = f"[**{title}**]({note_path})"
-        if url:
-            title_cell += f" · [download]({url})"
+        pdf_cell = f"[PDF]({url})" if url else "—"
 
         authors = escape_md(str(p.get("authors", "—")))
         venue_parts = [str(p.get("venue", "")).strip(), str(p.get("year", "")).strip()]
         venue = escape_md(" ".join(part for part in venue_parts if part) or "—")
         date_read = escape_md(str(p.get("date_read", "—")))
 
-        lines.append(f"| {title_cell} | {authors} | {venue} | {date_read} |")
+        lines.append(f"| {title_cell} | {authors} | {venue} | {date_read} | {pdf_cell} |")
 
     return "\n".join(lines)
 
