@@ -11,8 +11,6 @@ date_read: 2026-11-25
 
 Brief summary paragraph of what the paper does and why it matters.
 
-## Takeaways
-
 Main thoughts and what stuck after reading.
 
 ## Citation

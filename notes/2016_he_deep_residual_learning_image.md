@@ -11,8 +11,6 @@ date_read: 2026-11-25
 
 ResNet solved the depth limit of neural networks by adding identity skip connections so each layer block learns a residual `F(x) = H(x) - x` instead of the full mapping, winning ILSVRC 2015 with 3.57% top-5 error.
 
-## Takeaways
-
 if adding extra layers shouldn't (in theory) hurt a model, those layers should at least be able to learn an identity mapping. Letting a block output `F(x) + x` makes pushing the residual toward zero easy while adding no extra parameters or compute.
 
 Residual connection is now a default building block everywhere from CNNs to Transformers.

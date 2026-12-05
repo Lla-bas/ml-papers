@@ -152,8 +152,6 @@ def main() -> int:
         f"---\n\n"
         f"# {title}\n\n"
         f"\n\n"
-        f"## Takeaways\n\n"
-        f"\n\n"
         f"## Citation\n```bibtex\n{bib_entry}\n```\n"
     )
 

@@ -11,8 +11,6 @@ date_read: 2026-11-25
 
 AlexNet showed that a large deep CNN trained on GPUs could beat classical vision pipelines on ImageNet (15.3% vs 26.2% top-5 error), starting the modern deep learning era.
 
-## Takeaways
-
 Combining the GPU compute power with architectural choices like ReLU, dropout and normalization allowed the training of a 60M parameter network without overfitting.
 
 ReLU, compared to tahn/sigmoid is much less saturating, speeding up convergence.
