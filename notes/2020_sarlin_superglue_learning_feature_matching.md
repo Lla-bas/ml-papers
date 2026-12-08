@@ -9,6 +9,7 @@ date_read: 2026-12-05
 
 # SuperGlue: Learning Feature Matching with Graph Neural Networks
 ![alt text](image-1.png)
+
 SuperGlue combines Graph Neural Networks (deep learning) and Optimal Transport (classical optimization) to perform Local Feature Matching as part of a Simultaneous Localization and Mapping (SLAM) pipeline.
 
 Inside SLAM, SuperGlue acts as the middle-end matcher between the Detector & Descriptor front-end and the back-end Optimizer.
